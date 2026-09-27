@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8fafb" />
+    <title>Photography Coach — Prototype 01</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app" id="app">
+      <input id="reference-input" class="reference-file-input" type="file" accept="image/*" />
+      <header class="app-header">
+        <div class="brand-copy">
+          <span class="brand-name">PHOTOGRAPHY COACH</span>
+          <span class="prototype-tag">PROTOTYPE 01 / ROTATION GUIDANCE</span>
+        </div>
+      </header>
+
+      <section class="upload-screen" id="upload-screen" aria-labelledby="upload-title">
+        <div class="intro">
+          <h1 id="upload-title">Find the right angle.</h1>
+          <p class="intro-copy">Upload a reference photo, then open the camera to match its orientation while you shoot.</p>
+        </div>
+
+        <label class="upload-card" for="reference-input" id="upload-card">
+          <span class="reference-slot-label">REFERENCE 01</span>
+          <span class="upload-placeholder" id="upload-placeholder">
+            <span class="add-reference-icon" aria-hidden="true">+</span>
+            <strong>ADD REFERENCE</strong>
+          </span>
+          <img id="reference-preview" class="reference-preview" alt="Your selected reference photo" hidden />
+          <span class="change-photo" id="change-photo" hidden>CHANGE REFERENCE</span>
+        </label>
+
+        <div class="prototype-note" role="note"><strong>PROTOTYPE NOTE</strong><span>Target angles are simulated.<br />AI image analysis is not implemented yet.</span></div>
+        <button class="primary-button" id="open-camera" type="button" disabled>Open Camera <span aria-hidden="true">↗</span></button>
+      </section>
+
+      <section class="camera-screen" id="camera-screen" aria-labelledby="camera-title" hidden>
+        <div class="camera-chrome-top">
+          <button class="reference-overlay" id="change-camera-reference" type="button" aria-label="Current reference photo. Upload a different reference photo"><img id="reference-small" alt="Your uploaded reference photo thumbnail" /><div><strong>REFERENCE</strong><small>Tap to change</small></div></button>
+          <div class="camera-tools" role="group" aria-label="Camera controls, visual only">
+            <span class="camera-tool" aria-label="Flash, visual only"><b aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 6 13h5l-.5 9L18 11h-5l.5-9Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Flash</small></span>
+            <span class="camera-tool" aria-label="Aspect ratio 4 to 3, visual only"><b aria-hidden="true">4:3</b><small>Ratio</small></span>
+            <span class="camera-tool" aria-label="Flip camera, visual only"><b aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m16 3 3 3-3 3M5 6h14M8 21l-3-3 3-3m11 3H5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></b><small>Flip</small></span>
+          </div>
+          <div class="camera-topline">
+            <span class="simulated-label">PROTOTYPE · SIMULATED CAMERA</span>
+          </div>
+        </div>
+        <div class="camera-view" id="camera-view" aria-label="Portrait 4:3 simulated camera viewfinder">
+          <div class="camera-scene" id="camera-scene" aria-hidden="true"></div>
+          <div class="composition-grid" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div class="guide" id="guide">
+            <svg class="rotation-arrow" id="rotation-arrow" viewBox="0 0 200 200" aria-hidden="true">
+              <circle class="ring-track" cx="100" cy="100" r="76" />
+              <g>
+                <path id="remaining-arc" class="remaining-arc" />
+                <path id="arrow-head" class="arrow-head" />
+              </g>
+              <circle id="target-marker" class="target-marker" cx="100" cy="24" r="5" />
+            </svg>
+            <div class="phone-icon orientation-indicator" id="phone-icon" aria-hidden="true"><span class="phone-outline"></span><span class="phone-speaker-line"></span><span class="phone-home-line"></span></div>
+          </div>
+          <div class="camera-instruction" aria-live="polite" aria-atomic="true">
+            <h1 id="camera-title"><span id="instruction-title">Rotate right</span></h1>
+            <span id="instruction-detail">A little more</span>
+          </div>
+          <div class="zoom-indicators" aria-label="Zoom indicators, visual only"><span>.5</span><span class="selected">1×</span><span>2</span></div>
+          <div class="capture-feedback" id="capture-feedback" aria-hidden="true"></div>
+        </div>
+        <div class="camera-chrome-bottom">
+          <button class="shutter-button" id="shutter-button" type="button" aria-label="Capture photo, prototype visual feedback only"><span aria-hidden="true"></span></button>
+        </div>
+        <div class="test-layer" id="test-layer" role="group" aria-labelledby="test-layer-label">
+          <strong class="test-layer-label" id="test-layer-label">TEST ONLY · ROTATION</strong>
+          <div class="simulation-controls" id="simulation-controls">
+            <div class="control-buttons">
+              <button id="rotate-left" type="button" aria-label="Press and hold to rotate left"><span aria-hidden="true">↶</span><small>Left</small></button>
+              <button id="rotate-right" type="button" aria-label="Press and hold to rotate right"><small>Right</small><span aria-hidden="true">↷</span></button>
+            </div>
+            <small class="test-instruction">Press and hold to simulate.</small>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

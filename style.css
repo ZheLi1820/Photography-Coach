@@ -1,0 +1,339 @@
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1c2829;background:#eeece5;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-height:100vh}.app{width:min(100%,430px);min-height:100vh;margin:auto;background:#f8f7f2;box-shadow:0 16px 60px #23333316}.app-header{height:75px;padding:0 25px;display:flex;align-items:center;gap:9px;border-bottom:1px solid #e6e7df}.brand-mark{width:24px;height:24px;border:2.5px solid #1c4945;border-radius:50%;display:grid;place-items:center}.brand-mark span{width:8px;height:8px;border:2px solid #1c4945;border-radius:50%}.brand-name{font-weight:800;font-size:23px;letter-spacing:-1.5px;color:#1c4945}.prototype-tag{margin-left:auto;font-size:9px;letter-spacing:1.3px;font-weight:800;color:#73827d}.upload-screen,.camera-screen{padding:25px}.intro{padding:20px 0 25px}.eyebrow{margin:0;color:#4f8575;font-size:10px;font-weight:850;letter-spacing:1.8px}.intro h1{font-size:42px;line-height:1.06;letter-spacing:-2.7px;margin:15px 0 14px;font-weight:780}.intro h1 em{font-family:Georgia,serif;font-weight:400;color:#43836e}.intro-copy{color:#687573;font-size:15px;line-height:1.55;margin:0;max-width:330px}.upload-card{height:285px;border:1.5px dashed #a8b9ac;border-radius:18px;background:#edf2e9;display:flex;justify-content:center;align-items:center;position:relative;overflow:hidden;cursor:pointer;text-align:center}.upload-card:focus-within{outline:3px solid #7bb49c;outline-offset:3px}.upload-card input{position:absolute;width:1px;height:1px;opacity:0}.upload-placeholder{display:flex;flex-direction:column;align-items:center;color:#718078;font-size:13px;gap:7px}.upload-placeholder strong{color:#29463f;font-size:16px}.upload-icon{width:62px;height:62px;display:grid;place-items:center;border-radius:50%;background:#dce9dc;color:#4b826d;margin-bottom:10px}.upload-icon svg{width:32px}.reference-preview{width:100%;height:100%;object-fit:cover}.change-photo{position:absolute;bottom:13px;right:13px;background:#f8f7f2e8;border-radius:20px;padding:7px 11px;font-size:11px;font-weight:750;color:#23433c}.step-note{display:flex;align-items:flex-start;gap:13px;margin:23px 2px;color:#41564d;font-size:13px;line-height:1.45}.step-number{width:26px;height:26px;border-radius:50%;background:#dce9dc;display:grid;place-items:center;color:#2a6752;font-size:10px;font-weight:850;flex:none}.step-note small{font-size:12px;color:#809087}.primary-button{width:100%;height:56px;border:0;border-radius:12px;background:#194e41;color:#fff;font-size:15px;font-weight:750;display:flex;justify-content:center;align-items:center;gap:10px;cursor:pointer}.primary-button span{font-size:20px;font-weight:400}.primary-button:disabled{background:#cad5cc;color:#f6f8f4;cursor:not-allowed}.primary-button:not(:disabled):hover{background:#103e32}.camera-screen{padding-top:24px}.camera-heading{display:flex;align-items:center;gap:15px;margin-bottom:20px}.back-button{width:38px;height:38px;border:1px solid #d9e1d8;border-radius:50%;background:#fff;color:#235544;font-size:23px;cursor:pointer}.camera-heading h1{font-size:22px;letter-spacing:-.8px;margin:3px 0 0}.camera-step{font-size:10px;font-weight:800;color:#8c9890;margin-left:auto;white-space:nowrap}.camera-view{height:390px;position:relative;overflow:hidden;border-radius:17px;background:radial-gradient(circle at 68% 28%,#566f68 0,#38564f 28%,transparent 54%),linear-gradient(150deg,#2b433d 0%,#182c29 60%,#12221f 100%);color:#fff}.camera-view::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,transparent 45%,#1e3531cc 46%,#1d322ec9 65%,transparent 66%);opacity:.65}.camera-view::after{content:"";position:absolute;bottom:-85px;right:-100px;width:340px;height:220px;border-radius:45%;background:#182b27a1;transform:rotate(-22deg)}.viewfinder-corners i{position:absolute;width:19px;height:19px;border-color:#ffffff8c;border-style:solid;z-index:1}.viewfinder-corners i:nth-child(1){top:17px;left:17px;border-width:1px 0 0 1px}.viewfinder-corners i:nth-child(2){top:17px;right:17px;border-width:1px 1px 0 0}.viewfinder-corners i:nth-child(3){bottom:17px;left:17px;border-width:0 0 1px 1px}.viewfinder-corners i:nth-child(4){bottom:17px;right:17px;border-width:0 1px 1px 0}.camera-topline{position:absolute;z-index:2;top:24px;left:30px;right:30px;display:flex;align-items:center;gap:7px;font-size:9px;letter-spacing:1.4px;font-weight:800;color:#e5f0e9}.live-dot{width:6px;height:6px;background:#afe4c7;border-radius:50%}.angle-readout{margin-left:auto;font-size:12px;letter-spacing:0}.guide{position:absolute;z-index:2;top:75px;left:50%;width:200px;height:200px;transform:translateX(-50%)}.rotation-arrow{width:200px;height:200px;color:#b8eccd;filter:drop-shadow(0 2px 5px #102722)}.rotation-arrow.counterclockwise{transform:scaleX(-1)}.phone-icon{position:absolute;top:49px;left:69px;width:62px;height:105px;background:#f5f5e9;border:3px solid #e6ede7;border-radius:11px;box-shadow:0 9px 22px #091d19aa;display:flex;align-items:center;flex-direction:column;transform:rotate(0deg) translateY(0);transition:transform .25s ease}.phone-speaker{width:15px;height:3px;border-radius:5px;background:#92a9a0;margin-top:5px}.phone-screen{width:48px;height:75px;background:linear-gradient(145deg,#76a591 0%,#446e62 49%,#23483d 50%,#31564b 100%);margin-top:5px;overflow:hidden}.phone-horizon{height:1px;background:#c2e4c8;margin-top:39px;transform:rotate(-10deg)}.phone-home{width:6px;height:6px;border:1px solid #93a79c;border-radius:50%;margin-top:3px}.success-icon{position:absolute;z-index:2;top:125px;left:50%;transform:translateX(-50%);width:90px;height:90px;display:grid;place-items:center;border:2px solid #d2f9df;border-radius:50%;color:#d2f9df;font-size:48px;background:#29654ac9}.camera-instruction{position:absolute;z-index:2;left:15px;right:15px;bottom:43px;text-align:center;display:flex;flex-direction:column;gap:6px}.camera-instruction strong{font-size:20px;letter-spacing:-.4px}.camera-instruction span{font-size:12px;color:#d0ded5}.reference-strip{display:flex;gap:11px;align-items:center;margin:15px 1px 25px}.reference-strip img{width:45px;height:45px;object-fit:cover;border-radius:7px}.reference-strip div{display:flex;flex-direction:column;gap:3px}.reference-strip span{font-size:9px;color:#819188;letter-spacing:1.2px;font-weight:850}.reference-strip strong{font-size:12px;color:#345548}.simulation-controls{border:1px dashed #b9c7b7;border-radius:14px;background:#f0f3eb;padding:16px}.simulation-heading{display:flex;align-items:center;gap:9px}.simulation-heading strong{font-size:13px;color:#314b40}.simulation-badge{padding:5px 6px;border-radius:4px;background:#dce7d8;color:#42624b;font-size:8px;letter-spacing:.8px;font-weight:900}.simulation-controls p{margin:9px 0 14px;color:#718075;font-size:11px;line-height:1.5}.control-buttons{display:flex;gap:9px}.control-buttons button{width:50%;height:43px;border:1px solid #b9cbbd;border-radius:9px;background:#fff;color:#2a5747;font:inherit;font-size:12px;font-weight:750;cursor:pointer}.control-buttons button:hover{background:#e1ece2}.control-buttons button span{font-size:20px;vertical-align:-2px;padding:0 6px}.shake{animation:shake .42s ease-in-out}@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}[hidden]{display:none!important}@media(max-width:360px){.upload-screen,.camera-screen{padding-left:18px;padding-right:18px}.intro h1{font-size:37px}.camera-view{height:360px}}@media(min-width:600px){body{padding:35px 0}.app{min-height:calc(100vh - 70px);border-radius:22px;overflow:hidden}}
+
+/* Camera view revision */
+body.camera-mode{padding:0;overflow:hidden}
+.app.camera-active{height:100dvh;min-height:0;border-radius:0;overflow:hidden}
+.app.camera-active .app-header{display:none}
+.camera-screen{height:100dvh;min-height:0;padding:0;position:relative;isolation:isolate}
+.camera-view{position:absolute;inset:0;width:100%;height:100%;border-radius:0;background:#27312d url("camera-scene.png") center center/cover no-repeat}
+.camera-view::before{z-index:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.08) 27%,rgba(0,0,0,.07) 57%,rgba(0,0,0,.7) 100%);opacity:1}
+.camera-view::after{display:none}
+.camera-topline{top:max(18px,env(safe-area-inset-top));left:17px;right:17px;gap:10px;font-size:10px}
+.back-button{width:38px;height:38px;flex:none;border:1px solid #ffffff8a;background:#15241fb3;color:white;backdrop-filter:blur(10px)}
+.simulated-label{display:flex;align-items:center;gap:7px;padding:10px 12px;border-radius:30px;background:#10231dcc;white-space:nowrap}
+.live-dot{background:#91e0bb;box-shadow:0 0 0 3px #91e0bb30}
+.angle-readout{padding:8px 10px;border-radius:8px;background:#10231dcc;font-size:12px}
+.reference-overlay{position:absolute;z-index:2;top:max(76px,calc(env(safe-area-inset-top) + 60px));right:17px;display:flex;align-items:center;gap:8px;padding:6px 9px 6px 6px;border:1px solid #ffffff61;border-radius:10px;background:#11211fcc;color:white;backdrop-filter:blur(12px);box-shadow:0 5px 18px #0004}
+.reference-overlay img{width:46px;height:54px;object-fit:cover;border-radius:5px}
+.reference-overlay div{display:flex;flex-direction:column;gap:4px}
+.reference-overlay span{font-size:9px;font-weight:800;letter-spacing:1.2px;color:#d5eadb}
+.reference-overlay strong{font-size:10px;font-weight:700;white-space:nowrap}
+.guide{top:45%;left:50%;width:200px;height:200px;transform:translate(-50%,-50%)}
+.rotation-arrow{position:absolute;inset:0;color:#dcffe5;filter:drop-shadow(0 2px 5px #061d13aa)}
+.ring-track{fill:none;stroke:#ffffff54;stroke-width:2;stroke-dasharray:3 7}
+.remaining-arc,.arrow-head{fill:none;stroke:#c8ffdc;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px #8df6ad)}
+.phone-icon{background:#17271fad;border-color:#e2f8e6e6;box-shadow:0 7px 25px #061a1599;transform:none;transition:none;backdrop-filter:blur(8px)}
+.phone-speaker{background:#e7f4e8}
+.phone-screen{background:#b7e3ca33;border:1px solid #dff8e674}
+.phone-horizon{background:#ddf7e6;transform:none}
+.phone-home{border-color:#e7f4e8}
+.remaining-angle{position:absolute;top:210px;left:50%;transform:translateX(-50%);padding:6px 10px;border-radius:15px;background:#10251fd9;color:#edfff0;font-size:12px;font-weight:800;white-space:nowrap}
+.camera-instruction{bottom:162px;left:20px;right:20px;gap:4px;text-shadow:0 2px 8px #000b;transition:bottom .2s ease}
+.camera-instruction h1{margin:0;color:white;font-size:25px;font-weight:800;letter-spacing:-.8px}
+.camera-instruction span{font-size:12px;color:#eef6ef}
+.camera-screen.controls-hidden .camera-instruction{bottom:max(55px,calc(env(safe-area-inset-bottom) + 36px))}
+.test-layer{position:absolute;z-index:5;bottom:max(16px,env(safe-area-inset-bottom));left:18px;right:18px;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.test-toggle{border:1px solid #ffffff80;border-radius:7px;background:#142b25c9;color:#fff;padding:7px 9px;font:inherit;font-size:9px;font-weight:900;letter-spacing:.8px;cursor:pointer;backdrop-filter:blur(10px)}
+.test-toggle span{margin-left:8px;font-weight:600;letter-spacing:0;text-decoration:underline}
+.simulation-controls{width:100%;padding:11px 12px;border:1px solid #ffffff61;border-radius:11px;background:#142b25d9;color:white;backdrop-filter:blur(14px);box-shadow:0 6px 22px #0005}
+.simulation-controls strong{font-size:11px}
+.simulation-controls small{display:block;margin-top:6px;font-size:9px;color:#d3e5d8}
+.control-buttons{margin-top:8px;gap:8px}
+.control-buttons button{height:35px;border:1px solid #ffffff80;border-radius:7px;background:#ffffffeb;color:#214b3a;font-size:11px}
+.control-buttons button:hover{background:#d5f0dc}
+.control-buttons button span{font-size:16px}
+@media(max-height:680px){.guide{top:43%;transform:translate(-50%,-50%) scale(.82)}.camera-instruction{bottom:148px}.camera-screen.controls-hidden .camera-instruction{bottom:48px}.reference-overlay img{height:42px}}
+
+.camera-instruction h1 span{font-size:inherit;color:inherit}
+
+/* Interaction revision: the scene rotates independently of the camera UI. */
+.camera-view{background:#27312d}
+.camera-scene{position:absolute;z-index:0;inset:-60%;background:url("camera-scene.png") center/cover no-repeat;transform-origin:center;will-change:transform;pointer-events:none}
+.camera-view::before{z-index:1;pointer-events:none}
+.control-buttons button{touch-action:none;user-select:none}
+.guide.matched .remaining-arc,.guide.matched .arrow-head{stroke:#abffbf}
+.guide.matched .ring-track{stroke:#abffbf8c}
+.guide.matched .phone-icon{border-color:#abffbf}
+.guide.matched .remaining-angle{background:#174f34;color:#e5ffeb}
+
+
+/* The target marker stays fixed while the arrow length changes. */
+.target-marker{fill:#e2ffe8;stroke:#24513c;stroke-width:2;filter:drop-shadow(0 0 4px #d1ffe4)}
+
+.reference-overlay{font:inherit;text-align:left;cursor:pointer}
+.reference-overlay small{color:#dceee0;font-size:9px}
+.reference-overlay:focus-visible{outline:2px solid #e2ffe8;outline-offset:3px}
+
+
+/* Upload Page content hierarchy */
+.app-header{min-height:75px;height:auto}
+.brand-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.brand-name{font-size:15px;letter-spacing:1.2px;line-height:1.2;white-space:nowrap}
+.prototype-tag{margin-left:0;font-size:10px;letter-spacing:.2px;font-weight:650;color:#73827d}
+.upload-screen .intro{padding-top:15px}
+.upload-screen .intro h1{margin-top:7px}
+.prototype-note{display:flex;flex-direction:column;gap:5px;margin:21px 2px 22px;padding-left:12px;border-left:2px solid #8cb69b;color:#60736a}
+.prototype-note strong{font-size:10px;font-weight:850;letter-spacing:1.3px;color:#3b7259}
+.prototype-note span{font-size:12px;line-height:1.5}
+
+
+/* Camera structure for Prototype 01 */
+.reference-file-input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.app:has(.reference-file-input:focus-visible) .upload-card{outline:3px solid #7bb49c;outline-offset:3px}
+.composition-grid{position:absolute;inset:0;z-index:1;pointer-events:none}
+.composition-grid span{position:absolute;background:#ffffff4d;box-shadow:0 0 2px #0005}
+.composition-grid span:nth-child(1),.composition-grid span:nth-child(2){top:0;bottom:0;width:1px}
+.composition-grid span:nth-child(1){left:33.333%}
+.composition-grid span:nth-child(2){left:66.667%}
+.composition-grid span:nth-child(3),.composition-grid span:nth-child(4){left:0;right:0;height:1px}
+.composition-grid span:nth-child(3){top:33.333%}
+.composition-grid span:nth-child(4){top:66.667%}
+.reference-overlay{top:max(18px,env(safe-area-inset-top));left:17px;right:auto;width:clamp(155px,43vw,185px);min-height:62px}
+.reference-overlay img{width:38px;height:46px;flex:none}
+.reference-overlay div{min-width:0;gap:2px}
+.reference-overlay strong{white-space:normal;line-height:1.2}
+.reference-overlay small{line-height:1.2}
+.camera-tools{position:absolute;z-index:3;top:max(18px,env(safe-area-inset-top));right:13px;display:flex;gap:3px;pointer-events:none}
+.camera-tool{width:38px;height:55px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:1px solid #ffffff4d;border-radius:9px;background:#10231dcc;color:white;text-shadow:0 1px 3px #0009}
+.camera-tool b{font-size:18px;line-height:1;font-weight:600}
+.camera-tool:nth-child(2) b{font-size:14px}
+.camera-tool small{font-size:8px;line-height:1}
+.camera-topline{top:max(101px,calc(env(safe-area-inset-top) + 83px));left:17px;right:auto}
+.simulated-label{font-size:9px;padding:7px 10px}
+.camera-instruction,.camera-screen.controls-hidden .camera-instruction{bottom:max(185px,calc(env(safe-area-inset-bottom) + 170px))}
+.zoom-indicators{position:absolute;z-index:3;left:50%;bottom:max(112px,calc(env(safe-area-inset-bottom) + 96px));transform:translateX(-50%);display:flex;align-items:center;gap:8px;color:white;font-size:12px;font-weight:750;text-shadow:0 1px 4px #000b;pointer-events:none}
+.zoom-indicators span{width:30px;height:30px;display:grid;place-items:center}
+.zoom-indicators .selected{border:1px solid #ffffff73;border-radius:50%;background:#10231dd9}
+.shutter-button{position:absolute;z-index:4;left:50%;bottom:max(17px,env(safe-area-inset-bottom));transform:translateX(-50%);width:76px;height:76px;border:3px solid #fff;border-radius:50%;background:#081b17a1;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 18px #0008}
+.shutter-button span{width:58px;height:58px;border-radius:50%;background:#fff;transition:transform .15s ease}
+.shutter-button.capturing span{transform:scale(.85)}
+.shutter-button:focus-visible{outline:3px solid #c8ffdc;outline-offset:4px}
+.capture-feedback{position:absolute;inset:0;z-index:6;background:#fff;opacity:0;pointer-events:none}
+.capture-feedback.active{animation:capture-flash .28s ease-out}
+@keyframes capture-flash{0%{opacity:0}18%{opacity:.82}100%{opacity:0}}
+.test-layer{z-index:8;top:max(103px,calc(env(safe-area-inset-top) + 85px));right:14px;bottom:auto;left:auto;width:210px;gap:4px}
+.test-toggle{padding:5px 8px;background:#102a22ba}
+.simulation-controls{width:100%;padding:8px;background:#102a22b8;border-color:#ffffff8c}
+.simulation-controls strong{font-size:10px}
+.simulation-controls small{font-size:8px;line-height:1.2;margin-top:4px}
+.control-buttons{margin-top:6px;gap:6px}
+.control-buttons button{height:33px;font-size:10px;padding:0}
+.control-buttons button span{font-size:14px;padding:0 3px}
+@media(max-height:720px){.guide{top:52%;transform:translate(-50%,-50%) scale(.78)}.camera-instruction,.camera-screen.controls-hidden .camera-instruction{bottom:150px}}
+@media(max-height:620px){.test-layer{top:88px;transform:scale(.85);transform-origin:top right}}
+
+
+/* Light camera chrome around the portrait 4:3 viewfinder. */
+.camera-screen{display:flex;flex-direction:column;align-items:center;background:#f8f7f2;color:#1c2829;overflow:hidden}
+.camera-chrome-top{position:relative;width:100%;height:100px;flex:0 0 100px;background:#f8f7f2}
+/* A portrait 4:3 camera frame has a 3:4 width-to-height ratio. */
+.camera-view{position:relative;inset:auto;width:auto;height:min(133.333vw,573px,calc(100dvh - 300px));aspect-ratio:3/4;max-width:100%;flex:none;border:3px solid #fff;outline:2px solid #263d34;border-radius:0;box-shadow:0 3px 15px #1b362725}
+.camera-chrome-bottom{position:relative;width:100%;flex:1;min-height:0;background:#f8f7f2}
+.reference-overlay{top:10px;left:15px;right:auto;min-height:62px;background:#ffffffd9;border-color:#d6ded3;color:#223d31;box-shadow:0 2px 7px #283d241a;backdrop-filter:none}
+.reference-overlay span{color:#5b7867}
+.reference-overlay strong{color:#223d31}
+.reference-overlay small{color:#61796a}
+.reference-overlay:focus-visible{outline-color:#286346}
+.camera-tools{top:12px;right:14px}
+.camera-tool{height:48px;border:0;background:none;color:#29463b;text-shadow:none}
+.camera-topline{top:auto;bottom:4px;left:16px;right:auto;color:#627c6a}
+.simulated-label{background:none;color:#627c6a;padding:0;font-size:9px;letter-spacing:1.1px}
+.guide{top:42%}
+.camera-instruction,.camera-screen.controls-hidden .camera-instruction{bottom:100px}
+.zoom-indicators{bottom:48px}
+.shutter-button{bottom:max(18px,env(safe-area-inset-bottom));border-color:#244936;background:#f7f8f3;box-shadow:0 3px 13px #1a332529}
+.shutter-button span{background:#fff;box-shadow:inset 0 0 0 1px #d5ded4}
+.test-layer{top:calc(65px + min(133.333vw,573px,calc(100dvh - 300px)));bottom:auto;right:14px;left:auto;width:210px;transform:none}
+.test-toggle{background:#1d493bb0;border-color:#ffffffae;color:#fff}
+.simulation-controls{background:#f5f7ef99;border:1px solid #50735f99;color:#203f31;backdrop-filter:blur(6px);box-shadow:0 4px 15px #263a2924}
+.simulation-controls strong{color:#203f31}
+.simulation-controls small{color:#375c47}
+.control-buttons button{background:#ffffffd9;border-color:#8dae9a;color:#214f38}
+@media(max-height:700px){.guide{top:43%;transform:translate(-50%,-50%) scale(.72)}.camera-instruction,.camera-screen.controls-hidden .camera-instruction{bottom:95px}.camera-instruction h1{font-size:19px}.camera-instruction span{font-size:10px}.zoom-indicators{bottom:48px}}
+@media(max-height:620px){.guide{top:40%;transform:translate(-50%,-50%) scale(.55)}.camera-instruction,.camera-screen.controls-hidden .camera-instruction{bottom:88px}.camera-instruction h1{font-size:14px}.camera-instruction span{font-size:9px}.test-layer{transform:none}}
+
+/* Both screens share one device frame; the camera layout does not reserve space for testing. */
+.app,.app.camera-active{width:min(100%,430px);height:100dvh;min-height:0}
+.app{overflow:auto}
+.app.camera-active{overflow-x:hidden;overflow-y:auto}
+.camera-screen{height:100%;min-height:calc(196px + min(133.333vw,573.333px))}
+.camera-view{width:100%;max-width:none;height:auto;aspect-ratio:3/4}
+.camera-chrome-bottom{flex:1 0 96px}
+.test-layer{position:absolute;top:auto;bottom:6px;left:auto;right:14px;width:160px;gap:2px;align-items:stretch;padding:6px;border:1px solid #7897818c;border-radius:11px;background:rgba(239,245,235,.48);box-shadow:0 5px 16px #28453026;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.test-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;padding:0;border:0;border-radius:0;background:transparent;color:#234635;backdrop-filter:none;line-height:1.1}
+.simulation-controls{width:100%;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none}
+.simulation-controls strong{font-size:9px;line-height:1}
+.simulation-controls small{margin-top:2px;line-height:1.1}
+.control-buttons{margin-top:3px;gap:3px}
+.control-buttons button{height:27px;font-size:9px}
+.control-buttons button span{font-size:11px;padding:0 1px}
+@media(max-width:419px){.test-layer{transform:scale(.88);transform-origin:bottom right}}
+@media(max-width:360px){.test-layer{transform:scale(.68)}}
+@media(min-width:600px){
+  body.camera-mode{padding:35px 0}
+  .app,.app.camera-active{height:calc(100dvh - 70px);border-radius:22px}
+}
+
+/* Visual system: Photography Coach */
+:root{
+  --pc-canvas:#edf1f4;
+  --pc-surface:#f8fafb;
+  --pc-surface-2:#f1f5f7;
+  --pc-text:#11181c;
+  --pc-muted:#66737d;
+  --pc-line:#d5dee3;
+  --pc-line-strong:#aebbc3;
+  --pc-accent:#38c5dd;
+  --pc-accent-strong:#087f97;
+  --pc-accent-soft:#dff7fb;
+  font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--pc-text);
+  background:var(--pc-canvas)
+}
+body{background:var(--pc-canvas);color:var(--pc-text)}
+button,input{font:inherit}
+.app{background:var(--pc-surface);box-shadow:0 10px 32px rgba(19,32,39,.08)}
+
+/* Shared product header and upload screen */
+.app-header{min-height:72px;padding:0 26px;gap:11px;border-color:var(--pc-line);background:var(--pc-surface)}
+.brand-mark{width:22px;height:22px;border:1.5px solid var(--pc-accent-strong);border-radius:5px;transform:rotate(45deg)}
+.brand-mark span{width:7px;height:7px;border:1.5px solid var(--pc-accent-strong);border-radius:2px}
+.brand-copy{gap:2px}
+.brand-name{font-size:14px;font-weight:760;letter-spacing:1.1px;color:var(--pc-text)}
+.prototype-tag{font-size:9px;font-weight:620;letter-spacing:.35px;color:var(--pc-muted)}
+.upload-screen{padding:28px 26px 30px}
+.upload-screen .intro{padding:18px 0 27px}
+.upload-screen .intro h1{margin:8px 0 13px;font-size:40px;line-height:1.04;font-weight:720;letter-spacing:-1.8px;color:var(--pc-text)}
+.intro h1 em{font-family:inherit;font-style:normal;font-weight:inherit;color:inherit}
+.intro-copy{max-width:350px;font-size:14px;line-height:1.55;color:var(--pc-muted)}
+.upload-card{height:278px;border:1px dashed var(--pc-line-strong);border-radius:8px;background:var(--pc-surface-2)}
+.upload-card:hover{border-color:#7b909b;background:#eef3f6}
+.upload-card:focus-within,.app:has(.reference-file-input:focus-visible) .upload-card{outline:2px solid var(--pc-accent);outline-offset:2px}
+.upload-placeholder{gap:6px;color:var(--pc-muted);font-size:12px}
+.upload-placeholder strong{font-size:15px;font-weight:680;color:var(--pc-text)}
+.upload-icon{width:48px;height:48px;margin-bottom:10px;border:1px solid #b8d3d9;border-radius:6px;background:var(--pc-accent-soft);color:var(--pc-accent-strong)}
+.upload-icon svg{width:26px}
+.change-photo{right:10px;bottom:10px;padding:6px 9px;border:1px solid var(--pc-line);border-radius:5px;background:rgba(248,250,251,.92);color:#334149;font-size:10px;font-weight:650}
+.prototype-note{gap:4px;margin:20px 0 22px;padding:2px 0 2px 11px;border-left:2px solid var(--pc-accent);color:var(--pc-muted)}
+.prototype-note strong{font-size:9px;font-weight:760;letter-spacing:1.1px;color:var(--pc-accent-strong)}
+.prototype-note span{font-size:11px;line-height:1.5}
+.primary-button{height:52px;border:1px solid #11181c;border-radius:6px;background:#151d21;color:#f7fbfc;font-size:14px;font-weight:680;box-shadow:none}
+.primary-button span{color:var(--pc-accent)}
+.primary-button:not(:disabled):hover{background:#263137}
+.primary-button:focus-visible{outline:2px solid var(--pc-accent);outline-offset:3px}
+.primary-button:disabled{border-color:#d7dfe3;background:#e5eaed;color:#9aa6ad}
+
+/* Quiet camera chrome around the photographic viewfinder */
+.camera-screen,.camera-chrome-top,.camera-chrome-bottom{background:var(--pc-surface);color:var(--pc-text)}
+.camera-chrome-top{border-bottom:1px solid var(--pc-line)}
+.camera-view{border:0;border-bottom:1px solid var(--pc-line-strong);outline:0;box-shadow:none}
+.camera-view::before{background:linear-gradient(180deg,rgba(8,15,19,.18),transparent 24%,transparent 62%,rgba(8,15,19,.36));opacity:1}
+.composition-grid span{background:rgba(236,247,250,.36);box-shadow:none}
+.reference-overlay{top:10px;left:14px;min-height:60px;padding:6px 9px 6px 6px;gap:8px;border:1px solid var(--pc-line);border-radius:6px;background:#f8fafbed;color:var(--pc-text);box-shadow:none;backdrop-filter:blur(4px)}
+.reference-overlay:hover{border-color:#a5b6bf;background:#fff}
+.reference-overlay img{width:38px;height:46px;border-radius:3px}
+.reference-overlay div{gap:2px}
+.reference-overlay span{font-size:8px;font-weight:760;letter-spacing:1px;color:var(--pc-accent-strong)}
+.reference-overlay strong{font-size:10px;font-weight:680;color:var(--pc-text)}
+.reference-overlay small{font-size:8px;color:var(--pc-muted)}
+.reference-overlay:focus-visible{outline:2px solid var(--pc-accent);outline-offset:2px}
+.camera-tools{top:11px;right:13px;gap:5px}
+.camera-tool{width:36px;height:49px;gap:4px;border:0;border-radius:0;background:none;color:#53616a;text-shadow:none}
+.camera-tool b{width:19px;height:19px;display:grid;place-items:center;font-size:13px;font-weight:650;line-height:1}
+.camera-tool b svg{width:19px;height:19px;display:block}
+.camera-tool:nth-child(2) b{width:auto;font-size:12px;letter-spacing:-.3px}
+.camera-tool small{font-size:8px;color:#748089}
+.camera-topline{bottom:7px;color:var(--pc-muted)}
+.simulated-label{padding:0;border-radius:0;background:none;color:var(--pc-muted);font-size:8px;font-weight:720;letter-spacing:1px}
+.live-dot{width:5px;height:5px;background:var(--pc-accent);box-shadow:none}
+
+/* Rotation guidance uses the product accent only for meaningful state. */
+.rotation-arrow{color:#74e2f0;filter:none}
+.ring-track{stroke:rgba(225,241,245,.5);stroke-width:1.5;stroke-dasharray:2 7}
+.remaining-arc,.arrow-head{stroke:#74e2f0;stroke-width:5;filter:none}
+.target-marker{fill:#e8fcff;stroke:var(--pc-accent-strong);stroke-width:2;filter:none}
+.phone-icon{border:2px solid rgba(235,248,250,.9);border-radius:7px;background:rgba(13,23,28,.58);box-shadow:none;backdrop-filter:blur(4px)}
+.phone-speaker{background:#e6f8fb}
+.phone-screen{border:1px solid rgba(116,226,240,.45);background:rgba(56,197,221,.13)}
+.phone-horizon{background:#9beaf4}
+.phone-home{border-color:#e6f8fb}
+.camera-instruction{gap:4px;text-shadow:0 1px 3px rgba(0,0,0,.72)}
+.camera-instruction h1{font-size:23px;font-weight:680;letter-spacing:-.55px}
+.camera-instruction span{font-size:11px;color:#e4edf0}
+.guide.matched .remaining-arc,.guide.matched .arrow-head{stroke:#a7f1f8}
+.guide.matched .ring-track{stroke:rgba(167,241,248,.7)}
+.guide.matched .phone-icon{border-color:#a7f1f8}
+.zoom-indicators{gap:9px;font-size:11px;font-weight:650;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.zoom-indicators span{width:28px;height:28px}
+.zoom-indicators .selected{border:1px solid rgba(126,226,239,.85);border-radius:50%;background:rgba(9,20,25,.64);color:#b9f3f8}
+.shutter-button{width:74px;height:74px;border:2px solid #26333a;border-radius:50%;background:transparent;box-shadow:none}
+.shutter-button span{width:58px;height:58px;background:#fdfefe;box-shadow:inset 0 0 0 1px #c8d1d6}
+.shutter-button:hover span{background:var(--pc-accent-soft)}
+.shutter-button:focus-visible{outline:2px solid var(--pc-accent);outline-offset:3px}
+
+/* Prototype controls stay visually separate from the intended product UI. */
+.test-layer{border:1px solid rgba(118,139,150,.7);border-radius:6px;background:rgba(232,239,242,.68);color:#26333a;box-shadow:0 4px 12px rgba(24,39,47,.12);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.test-toggle{color:#26333a;font-size:8px;font-weight:780;letter-spacing:.9px}
+.test-toggle span{color:#586872;font-weight:600;letter-spacing:0;text-decoration:none}
+.simulation-controls,.simulation-controls strong{color:#26333a}
+.simulation-controls small{color:#5f7079}
+.control-buttons button{border:1px solid #aebdc5;border-radius:4px;background:rgba(250,252,253,.88);color:#27363e;font-weight:650}
+.control-buttons button:hover{border-color:#58bed0;background:#eefbfc;color:#086f84}
+.control-buttons button:focus-visible{outline:2px solid var(--pc-accent);outline-offset:1px}
+
+@media(max-width:360px){
+  .upload-screen{padding-left:20px;padding-right:20px}
+  .upload-screen .intro h1{font-size:36px}
+}
+@media(min-width:600px){.app,.app.camera-active{border-radius:10px}}
+
+/* Refinement: task-focused camera product identity */
+.app-header{padding:0 26px;gap:0}
+.brand-copy{gap:4px}
+.brand-name{font-size:13px;font-weight:760;letter-spacing:1.45px}
+.prototype-tag{font-size:8px;font-weight:570;letter-spacing:.75px;color:#7a868e}
+.upload-screen .intro{padding:21px 0 23px}
+.upload-screen .intro h1{margin:0 0 9px;font-size:27px;line-height:1.15;font-weight:650;letter-spacing:-.75px}
+.intro-copy{font-size:13px;line-height:1.5}
+
+/* The reference slot is an image input surface rather than a file-upload card. */
+.upload-card{height:300px;justify-content:center;align-items:center;border:1px solid #c9d3d9;border-radius:4px;background:#e9eef1;text-align:center}
+.upload-card:hover{border-color:#9cabb4;background:#e7ecef}
+.reference-slot-label{position:absolute;z-index:2;top:11px;left:12px;padding:4px 6px;border-radius:2px;background:rgba(248,250,251,.88);color:#59666e;font-size:8px;font-weight:720;letter-spacing:1.1px;line-height:1}
+.upload-placeholder{gap:7px;color:#47545c}
+.upload-placeholder strong{font-size:10px;font-weight:730;letter-spacing:1px;color:#344149}
+.add-reference-icon{width:32px;height:32px;display:grid;place-items:center;border:1px solid #aab7be;border-radius:3px;color:#4e5b63;font-size:22px;font-weight:300;line-height:1}
+.reference-preview{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.change-photo{z-index:2;padding:6px 8px;border-color:rgba(201,211,217,.9);border-radius:3px;background:rgba(248,250,251,.9);color:#3a474e;font-size:8px;letter-spacing:.7px}
+
+/* Camera system information remains neutral; cyan belongs to guidance. */
+.reference-overlay{width:132px;min-height:56px;padding:5px 7px 5px 5px}
+.reference-overlay img{width:36px;height:44px}
+.reference-overlay strong{font-size:8px;font-weight:730;letter-spacing:.85px;color:#36434a}
+.reference-overlay small{font-size:8px;color:#748089}
+.simulated-label{color:#7c878e;font-size:7px;font-weight:650;letter-spacing:.85px}
+.camera-tool{color:#4d5a62}
+.camera-tool small{color:#77838a}
+.zoom-indicators .selected{border-color:rgba(238,244,246,.7);background:rgba(18,27,32,.62);color:#fff}
+.shutter-button:hover span{background:#f4f7f8}
+
+/* Line-only phone orientation indicator. */
+.phone-icon.orientation-indicator{top:62px;left:63px;width:74px;height:74px;display:block;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;transform-origin:center;will-change:transform}
+.phone-outline{position:absolute;top:5px;left:19px;width:36px;height:64px;border:2px solid rgba(244,248,249,.94);border-radius:7px;background:transparent}
+.phone-speaker-line{position:absolute;top:11px;left:31px;width:12px;height:1.5px;border-radius:0;background:rgba(244,248,249,.94)}
+.phone-home-line{position:absolute;bottom:10px;left:31px;width:12px;height:1.5px;border-radius:0;background:rgba(244,248,249,.94)}
+.camera-instruction h1{font-size:21px;font-weight:640;letter-spacing:-.35px}
+.camera-instruction span{font-size:10px;letter-spacing:.05px}
+
+/* Compact, always-visible desktop prototype controller. */
+.test-layer{right:10px;bottom:7px;width:150px;gap:4px;padding:7px 8px;transform:none}
+.test-layer-label{font-size:8px;font-weight:760;letter-spacing:.8px;color:#46545c;line-height:1}
+.simulation-controls{display:block}
+.control-buttons{margin-top:1px;gap:5px}
+.control-buttons button{height:29px;display:flex;align-items:center;justify-content:center;gap:5px;font-size:9px}
+.control-buttons button span{padding:0;font-size:14px;line-height:1}
+.control-buttons button small{display:inline;margin:0;color:inherit;font-size:8px;line-height:1}
+.simulation-controls .test-instruction{display:block;margin-top:4px;color:#68767e;font-size:8px;line-height:1.1}
+@media(max-width:399px){.test-layer{width:130px;transform:none}.control-buttons button{gap:2px}}
+@media(max-width:360px){.test-layer{transform:none}.upload-screen .intro h1{font-size:25px}}
+
