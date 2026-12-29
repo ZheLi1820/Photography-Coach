@@ -9,6 +9,10 @@ Sometimes a friend puts a lot of care into getting dressed up, and the photo I t
 
 I wanted a camera that could give me one useful suggestion while I was still framing the shot. For this first prototype, I started with rotation. **Could the viewfinder show me which way to turn and when to stop without making me read an angle?**
 
+<p align="center">
+  <img src="assets/photography-coach-demo.gif" width="360" alt="Photography Coach demo showing the rotation arrow shrinking as the camera aligns, returning after a turn, and confirming a second match before the shutter flashes.">
+</p>
+
 ## Try it
 
 1. Select **Add Reference**, choose an image, then select **Open Camera**.
